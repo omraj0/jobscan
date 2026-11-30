@@ -1,12 +1,11 @@
-# Job scan — 29 Nov 2026, 10:53 UTC
+# Job scan — 30 Nov 2026, 12:08 UTC
 
-**3 new** since last run · 10 matched today · 1821 unique fetched from 19 boards
+**2 new** since last run · 7 matched today · 1803 unique fetched from 19 boards
 
 | Company | Role | Location | Age | Apply |
 |---|---|---|---|---|
-| PayPal | Sr Software Engineer - Java ( MuleSoft/Informatica) | Bangalore, Karnataka, India | 3d | [apply](https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Bangalore-Karnataka-India/Sr-Software-Engineer---Java---MuleSoft-Informatica-_R0138489-1) |
-| PayPal | Software Development Engineer in Test | Bangalore, Karnataka, India | 6d | [apply](https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Bangalore-Karnataka-India/Software-Development-Engineer-in-Test_R0138625) |
-| PayPal | Sr Software Development Engineer in Test | Bangalore, Karnataka, India | 6d | [apply](https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Bangalore-Karnataka-India/Sr-Software-Development-Engineer-in-Test_R0138624-1) |
+| Omnissa | Software Engineer/Senior SE- C#.net Distributed System | Bengaluru, India | 0d | [apply](https://omnissa.wd501.myworkdayjobs.com/en-US/omnissa_external_career_site/job/Bengaluru-India/Software-Engineer-Senior-SE-Staff-Engineer--C-net_R-101683-1) |
+| Salesforce | Software Engineering PMTS (NodeJs, Javascript, Distributed Systems) | India - Hyderabad | 0d | [apply](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Software-Engineering-PMTS--Full-Stack-_JR368588-1) |
 
 ## Boards that errored
 
@@ -14,3 +13,4 @@
 - `Visa (workday): HTTPError 429 Client Error: Too Many Requests for url: https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs`
 - `NVIDIA (workday): HTTPError 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs`
 - `McKesson (workday): HTTPError 429 Client Error: Too Many Requests for url: https://mckesson.wd3.myworkdayjobs.com/wday/cxs/mckesson/External_Careers/jobs`
+- `PayPal (workday): HTTPError 429 Client Error: Too Many Requests for url: https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jobs/jobs`
