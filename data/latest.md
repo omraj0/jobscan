@@ -1,11 +1,11 @@
-# Job scan — 30 Nov 2026, 12:08 UTC
+# Job scan — 01 Dec 2026, 19:48 UTC
 
-**2 new** since last run · 7 matched today · 1803 unique fetched from 19 boards
+**2 new** since last run · 5 matched today · 1782 unique fetched from 19 boards
 
 | Company | Role | Location | Age | Apply |
 |---|---|---|---|---|
-| Omnissa | Software Engineer/Senior SE- C#.net Distributed System | Bengaluru, India | 0d | [apply](https://omnissa.wd501.myworkdayjobs.com/en-US/omnissa_external_career_site/job/Bengaluru-India/Software-Engineer-Senior-SE-Staff-Engineer--C-net_R-101683-1) |
-| Salesforce | Software Engineering PMTS (NodeJs, Javascript, Distributed Systems) | India - Hyderabad | 0d | [apply](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Software-Engineering-PMTS--Full-Stack-_JR368588-1) |
+| GitLab | Backend Engineer (Go), Primitives: Workflow Engine | Remote, United Kingdom | 0d | [apply](https://job-boards.greenhouse.io/gitlab/jobs/8962191002) |
+| GitLab | Intermediate Backend Engineer, Abuse Engineering | Remote, Canada | 1d | [apply](https://job-boards.greenhouse.io/gitlab/jobs/8950620002) |
 
 ## Boards that errored
 
