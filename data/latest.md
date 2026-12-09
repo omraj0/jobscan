@@ -1,8 +1,14 @@
-# Job scan — 08 Dec 2026, 13:36 UTC
+# Job scan — 09 Dec 2026, 15:21 UTC
 
-**0 new** since last run · 8 matched today · 1691 unique fetched from 19 boards
+**5 new** since last run · 12 matched today · 1669 unique fetched from 19 boards
 
-_Nothing new this run._
+| Company | Role | Location | Age | Apply |
+|---|---|---|---|---|
+| GitLab | Intermediate Backend Engineer | Remote, Canada; Remote, United States | 0d | [apply](https://job-boards.greenhouse.io/gitlab/jobs/8952867002) |
+| GitLab | Intermediate Backend Engineer | Remote, United Kingdom | 0d | [apply](https://job-boards.greenhouse.io/gitlab/jobs/8973111002) |
+| GitLab | Intermediate Backend Engineer | Remote, Poland | 0d | [apply](https://job-boards.greenhouse.io/gitlab/jobs/8955478002) |
+| Pinterest | Sr. Software Engineer, Big Data, tvScientific | San Francisco, CA, US; Remote, US | 0d | [apply](https://www.pinterestcareers.com/jobs/?gh_jid=8402429) |
+| Salesforce | Software Engineering SMTS (Mulesoft) | India - Hyderabad | 1d | [apply](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Software-Engineering-SMTS--Mulesoft-_JR369322-1) |
 
 ## Boards that errored
 
